@@ -56,7 +56,7 @@ jobs:
           fetch-depth: 0
       - name: Check version
         id: check-version
-        uses: ./.github/actions/check-version
+        uses: tsilva/.github/.github/actions/check-version@b2de922ea54c3be72b134851aa9ca3535a72c80f
       - name: Setup uv
         if: steps.check-version.outputs.tag_exists == 'false'
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
