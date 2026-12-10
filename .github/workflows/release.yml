@@ -65,7 +65,7 @@ jobs:
           cache: true
       - name: Build and verify package artifacts
         if: steps.check-version.outputs.tag_exists == 'false'
-        uses: tsilva/.github/.github/actions/python-release-artifacts@8d641bed8870649b574620247d080acac86c9208
+        uses: tsilva/.github/.github/actions/python-release-artifacts@2317c4214dd7b572d669dd4bcdf747e919f5001d
 
   release:
     needs: [build]
