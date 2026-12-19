@@ -6,6 +6,13 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/pdfpress/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/tsilva/pdfpress/ci.yml?branch=main&amp;label=CI" alt="CI workflow status on main" /></a>
+  <a href="https://pypi.org/project/pdfpress/"><img src="https://img.shields.io/pypi/v/pdfpress?label=PyPI" alt="Latest pdfpress version on PyPI" /></a>
+  <a href="https://github.com/tsilva/pdfpress/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/Python-%E2%89%A53.11-blue" alt="Python 3.11 or newer" /></a>
+  <a href="https://github.com/tsilva/pdfpress/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 Use pdfpress to shrink a PDF, combine documents, extract pages or unlock a file you can open.
 
 ## Compress a PDF
