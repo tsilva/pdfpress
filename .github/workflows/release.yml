@@ -59,7 +59,7 @@ jobs:
       contents: write
     steps:
       - name: Create GitHub release
-        uses: tsilva/.github/.github/actions/publish-github-package-release@0754b41e54f0b6cf7682de46e7d4d50ca3abe6c0
+        uses: tsilva/.github/.github/actions/publish-github-package-release@0fe5660cbfb9aa3b9f701ea30fbdc08b6e043416
         with:
           tag: ${{ needs.build.outputs.tag }}
 
