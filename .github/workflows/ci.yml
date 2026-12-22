@@ -31,7 +31,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: tsilva/.github/.github/actions/setup-python-uv@aa93a1f3e7d45cc53bdbe13d0c818c5f379c0306
+      - uses: tsilva/.github/.github/actions/setup-python-uv@1f0d2cb9dfc3910f73a2607d6ccdfaf5d2f6839a
         with:
           python-version: "3.12"
           working-directory: "${{ github.workspace }}"
