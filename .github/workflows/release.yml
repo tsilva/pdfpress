@@ -45,7 +45,7 @@ jobs:
     needs: [test, pii-scan]
     permissions:
       contents: read
-    uses: tsilva/.github/.github/workflows/python-release-build.yml@e71116ed5867caa6f424a642af8f25838f486767
+    uses: tsilva/.github/.github/workflows/python-release-build.yml@2847031508ac85758de6089ba3f90c90989c29b7
     with:
       uv-version: "0.11.13"
       enable-cache: "auto"
